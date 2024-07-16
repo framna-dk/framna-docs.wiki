@@ -4,7 +4,7 @@ You can find these variables in the [.env.example](https://github.com/shapehq/sh
 
 To set the environment variables locally, copy the [.env.example](https://github.com/shapehq/shape-docs/blob/develop/.env.example) file to .env.local and update the values accordingly.
 
-| Environment Variable                          | Example Value                                  | Description                                                             |
+| Environment Variable                          | Value                                  | Description                                                             |
 |------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------|
 | SHAPE_DOCS_BASE_URL                           | http://localhost:3000                          | Base URL for the Shape Docs application.                                |
 | SHAPE_DOCS_PROJECT_CONFIGURATION_FILENAME     | .shape-docs.yml                                | Filename for the Shape Docs project configuration.                      |
@@ -17,7 +17,7 @@ To set the environment variables locally, copy the [.env.example](https://github
 | POSTGRESQL_USER                               | dbuser                                         | Username for PostgreSQL.                                                |
 | POSTGRESQL_DB                                 | db                                             | Database name for PostgreSQL.                                           |
 | REPOSITORY_NAME_SUFFIX                        | -openapi                                       | Suffix for repository names.                                            |
-| GITHUB_WEBHOOK_SECRET                         | Secret specified when [[creating the GitHub App|Creating a GitHub App]]. | Secret for GitHub webhooks.                                  |
+| GITHUB_WEBHOOK_SECRET                         | Secret specified when [creating the GitHub App](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App). | Secret for GitHub webhooks.                                  |
 | GITHUB_WEBHOK_REPOSITORY_ALLOWLIST            |                                                | Comma-separated allowlist for GitHub webhook repositories. See the [Restricting Webhooks](https://github.com/shapehq/shape-docs/wiki/Restricting-Webhooks) article for more information.                              |
 | GITHUB_WEBHOK_REPOSITORY_DISALLOWLIST         |                                                | Comma-separated disallowlist for GitHub webhook repositories. See the [Restricting Webhooks](https://github.com/shapehq/shape-docs/wiki/Restricting-Webhooks) article for more information.                           |
 | GITHUB_CLIENT_ID                              | Client ID of the GitHub App created according to [this article](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App).                           | Client ID for GitHub App.                                               |
