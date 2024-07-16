@@ -1,13 +1,13 @@
 ## [[🏠 Home|Home]]
 
-## 🚀 Getting Started
+### 🚀 Getting Started
 
 - [[Adding Documentation to Shape Docs|Adding Documentation to Shape Docs]]
 - [[Granting Access to Documentation|Granting Access to Documentation]]
 - [[Browsing Documentation|Browsing the Documentation]]
 - [[Updating Documentation|Updating Documentation]]
 
-## 👩‍💻 Deploying & Contributing
+### 👩‍💻 Deploying & Contributing
 
 - [[Creating a GitHub App|Creating a GitHub App]]
 - [[Setting Environment Variables|Setting Environment Variables]]
