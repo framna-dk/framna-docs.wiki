@@ -24,5 +24,3 @@ To set the environment variables locally, copy the [.env.example](https://github
 | GITHUB_CLIENT_SECRET                          | Client secret of the GitHub App created according to [this article](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App).                       | Client secret for GitHub App.                                           |
 | GITHUB_APP_ID                                 | ID of the GitHub App created according to [this article](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App).                                        | App ID for GitHub App.                                                  |
 | GITHUB_PRIVATE_KEY_BASE_64                    | Base 64 encoded version of the private key obtained when creating the GitHub App according to [this article](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App). | Base64 encoded private key for GitHub App.             |
-
-## Restricting webhooks to certain repositories
