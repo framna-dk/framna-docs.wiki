@@ -9,4 +9,6 @@ Shape Docs makes managing and previewing OpenAPI documentation a breeze, streaml
 - [[Deploying Shape Docs|Deploying Shape Docs]]
 - [[Adding Documentation to Shape Docs|Adding Documentation to Shape Docs]]
 - [[Granting Access to Documentation|Granting Access to Documentation]]
+- [[Browsing Documentation|Browsing the Documentation]]
+- [[Updating Documentation|Updating Documentation]]
 - [[Contributing|Contributing]]
