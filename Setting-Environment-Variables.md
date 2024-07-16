@@ -11,7 +11,7 @@ To set the environment variables locally, copy the [.env.example](https://github
 | NEXT_PUBLIC_SHAPE_DOCS_TITLE                  | Shape Docs                                     | Title for Shape Docs.                                                   |
 | NEXT_PUBLIC_SHAPE_DOCS_DESCRIPTION            | Documentation for Shape's APIs                 | Description for Shape Docs.                                             |
 | NEXTAUTH_URL_INTERNAL                         | http://localhost:3000                          | Internal URL for NextAuth.                                              |
-| NEXTAUTH_SECRET                               | Use [openssl rand -base64 32] to generate a 32 bytes value. | Secret for NextAuth.                                         |
+| NEXTAUTH_SECRET                               | Use `openssl rand -base64 32` to generate a 32 bytes value. | Secret for NextAuth.                                         |
 | REDIS_URL                                     | localhost                                      | URL for Redis.                                                          |
 | POSTGRESQL_HOST                               | localhost                                      | Host for PostgreSQL.                                                    |
 | POSTGRESQL_USER                               | dbuser                                         | Username for PostgreSQL.                                                |
