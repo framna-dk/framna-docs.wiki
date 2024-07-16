@@ -4,7 +4,7 @@
 
 - [[Adding Documentation to Shape Docs|Adding Documentation to Shape Docs]]
 - [[Granting Access to Documentation|Granting Access to Documentation]]
-- [[Browsing Documentation|Browsing the Documentation]]
+- [[Browsing Documentation|Browsing Documentation]]
 - [[Updating Documentation|Updating Documentation]]
 
 ### 👩‍💻 Deploying & Contributing
