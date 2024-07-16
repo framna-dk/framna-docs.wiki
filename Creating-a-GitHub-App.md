@@ -56,3 +56,14 @@ Save the GitHub App with the configuration. In summary, your GitHub App should h
 |Webhook URL|https://example.com/api/hooks/github|
 |Webhook secret|Generated using `openssl rand -hex 32`|
 |Repository permissions|Contents set to read-only, Pull requests set to read and write, and Metadata set to read only.|
+
+## Obtain the app details
+
+Once you have registered the GitHub App, you should take note of the following details:
+
+- App ID.
+- Client ID.
+- Client secret.
+- Private key.
+
+These details are needed when [[setting the environment variables|Setting Environment Variables]]. The client secret and private key can be generated from the app settings.
