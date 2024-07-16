@@ -1,6 +1,6 @@
-Each project in Shape Docs corresponds to a Git repository hosted on GitHub which contains one or more OpenAPI specifications that each document an API.
+Each project in Shape Docs corresponds to a Git repository hosted on GitHub that contains one or more OpenAPI specifications that each document an API.
 
-Shape Docs consumes documentation written in the [OpenAPI specification](https://www.openapis.org/), a specification that standardizes how APIs can be documented. OpenAPI specifications are written in YAML. If you are not already familiar with OpenAPI or YAML in general, you are encouraged to consult [OpenAPI’s Getting Started guide](https://learn.openapis.org/).
+Shape Docs consumes documentation written in the [OpenAPI specification](https://www.openapis.org/), a specification that standardizes how APIs can be documented. OpenAPI specifications are written in YAML. If you are not already familiar with OpenAPI or YAML in general, you are encouraged to consult the [OpenAPI’s Getting Started guide](https://learn.openapis.org/).
 
 Let's add a project to Shape Docs.
 
@@ -16,7 +16,7 @@ Open the GitHub website and create a new repository named "example-openapi" as s
 
 ### Add an OpenAPI Specification
 
-The next step is to push a file containing an OpenAPI specification to our newly created repository. This must be a YAML file. It can be named anything but the file must have either the “.yml” or “.yaml” extension and must be located in the root of our repository.
+The next step is to push a file containing an OpenAPI specification to our newly created repository. This must be a YAML file. It can be named anything, but the file must have either the “.yml” or “.yaml” extension and must be located in the root of our repository.
 
 The contents of the repository should look as below.
 
@@ -24,15 +24,15 @@ The contents of the repository should look as below.
 <img width="750" src="https://github.com/shapehq/shape-docs/blob/main/wiki/example-openapi-repository-without-config.png?raw=true" />
 </div>
 
-You can add all the OpenAPI specifications you would like to any branch or tag within the repository and they will all show up in the portal. See the [[Browsing the Documentation|Browsing the Documentation]] article for more information.
+You can add all the OpenAPI specifications you would like to any branch or tag within the repository, and they will all show up in the portal. See the [[Browsing the Documentation|Browsing the Documentation]] article for more information.
 
 ## Customize the Project
 
-By default Shape Docs will use the repository name with the “-openapi” ending removed as the name of the project and it will show a placeholder icon in the list of projects.
+By default, Shape Docs will use the repository name with the “-openapi” ending removed as the name of the project, and it will show a placeholder icon in the list of projects.
 
 This can be customized by adding a configuration file to the root of the repository. The name of the file should match the one specified by the [SHAPE_DOCS_PROJECT_CONFIGURATION_FILENAME](https://github.com/shapehq/shape-docs/wiki/Setting-Environment-Variables) environment variable. We'll assume this is set to ".shape-docs.yml".
 
-The configuration file can specify the name, icon, or both. Typically you will want to specify both the name and icon so projects are easily identifiable in the portal. We will customize our project by pushing the following file named ".shape-docs.yml" to the root of our repository.
+The configuration file can specify the name, icon, or both. Typically, you will want to specify both the name and icon so projects are easily identifiable in the portal. We will customize our project by pushing the following file named ".shape-docs.yml" to the root of our repository.
 
 ```yml
 name: Example
@@ -51,7 +51,7 @@ The contents of the repository should look as below.
 
 Shape Docs can display OpenAPI specifications that are hosted on a third-party public site. 
 
-These specifications can be listed in the project configuration file within a repository. Specifications are associated with a remote version. A project configuration file can list multiple remote versions and each version can have multiple specifications as shown below.
+These specifications can be listed in the project configuration file within a repository. Specifications are associated with a remote version. A project configuration file can list multiple remote versions, and each version can have multiple specifications as shown below.
 
 ```yml
 name: Example
