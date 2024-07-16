@@ -12,5 +12,5 @@
 - [[Creating a GitHub App|Creating a GitHub App]]
 - [[Setting Environment Variables|Setting Environment Variables]]
 - [[Deploying Shape Docs|Deploying Shape Docs]]
-- [[Restricting Webhooks|Restricting Webhooks]]
+- [[Limiting Pull Request Comments|Limiting Pull Request Comments]]
 - [[Contributing|Contributing]]
