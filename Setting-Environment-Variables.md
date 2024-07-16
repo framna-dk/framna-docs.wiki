@@ -6,17 +6,17 @@ To set the environment variables locally, copy the [.env.example](https://github
 
 | Environment Variable                          | Value                                  | Description                                                             |
 |------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------|
-| SHAPE_DOCS_BASE_URL                           | http://localhost:3000                          | Base URL for the Shape Docs application.                                |
-| SHAPE_DOCS_PROJECT_CONFIGURATION_FILENAME     | .shape-docs.yml                                | Filename for the Shape Docs project configuration.                      |
-| NEXT_PUBLIC_SHAPE_DOCS_TITLE                  | Shape Docs                                     | Title for Shape Docs.                                                   |
-| NEXT_PUBLIC_SHAPE_DOCS_DESCRIPTION            | Documentation for Shape's APIs                 | Description for Shape Docs.                                             |
+| SHAPE_DOCS_BASE_URL                           | http://localhost:3000                          | Base URL for the deployment.                                |
+| SHAPE_DOCS_PROJECT_CONFIGURATION_FILENAME     | .shape-docs.yml                                | Filename for the project configuration file residing in the repository. See the [Adding Documentation to Shape Docs](https://github.com/shapehq/shape-docs/wiki/Adding-Documentation-to-Shape-Docs) for more information.                      |
+| NEXT_PUBLIC_SHAPE_DOCS_TITLE                  | Shape Docs                                     | Title of the site.                                                   |
+| NEXT_PUBLIC_SHAPE_DOCS_DESCRIPTION            | Documentation for Shape's APIs                 | Metadata description of the site.                                             |
 | NEXTAUTH_URL_INTERNAL                         | http://localhost:3000                          | Internal URL for NextAuth.                                              |
 | NEXTAUTH_SECRET                               | Use `openssl rand -base64 32` to generate a 32 bytes value. | Secret for NextAuth.                                         |
 | REDIS_URL                                     | localhost                                      | URL for Redis.                                                          |
 | POSTGRESQL_HOST                               | localhost                                      | Host for PostgreSQL.                                                    |
 | POSTGRESQL_USER                               | dbuser                                         | Username for PostgreSQL.                                                |
 | POSTGRESQL_DB                                 | db                                             | Database name for PostgreSQL.                                           |
-| REPOSITORY_NAME_SUFFIX                        | -openapi                                       | Suffix for repository names.                                            |
+| REPOSITORY_NAME_SUFFIX                        | -openapi                                       | Suffix for repository names. Shape Docs only considers repositories with this suffix.                                            |
 | GITHUB_WEBHOOK_SECRET                         | Secret specified when [creating the GitHub App](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App). | Secret for GitHub webhooks.                                  |
 | GITHUB_WEBHOK_REPOSITORY_ALLOWLIST            |                                                | Comma-separated allowlist for GitHub webhook repositories. See the [Restricting Webhooks](https://github.com/shapehq/shape-docs/wiki/Restricting-Webhooks) article for more information.                              |
 | GITHUB_WEBHOK_REPOSITORY_DISALLOWLIST         |                                                | Comma-separated disallowlist for GitHub webhook repositories. See the [Restricting Webhooks](https://github.com/shapehq/shape-docs/wiki/Restricting-Webhooks) article for more information.                           |
