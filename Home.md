@@ -5,7 +5,7 @@ Shape Docs makes managing and previewing OpenAPI documentation a breeze, streaml
 ## 🚀 Getting Started
 
 - [[Creating a GitHub App|Creating a GitHub App]]
-- [[Environment Variables|Environment Variables]]
+- [[Setting Environment Variables|Setting Environment Variables]]
 - [[Deploying Shape Docs|Deploying Shape Docs]]
 - [[Adding Documentation to Shape Docs|Adding Documentation to Shape Docs]]
 - [[Sharing Documentation with Guests|Sharing Documentation with Guests]]
