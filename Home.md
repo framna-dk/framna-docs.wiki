@@ -8,5 +8,5 @@ Shape Docs makes managing and previewing OpenAPI documentation a breeze, streaml
 - [[Setting Environment Variables|Setting Environment Variables]]
 - [[Deploying Shape Docs|Deploying Shape Docs]]
 - [[Adding Documentation to Shape Docs|Adding Documentation to Shape Docs]]
-- [[Sharing Documentation with Guests|Sharing Documentation with Guests]]
+- [[Granting Access to Documentation|Granting Access to Documentation]]
 - [[Contributing|Contributing]]
