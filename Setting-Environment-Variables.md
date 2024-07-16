@@ -24,3 +24,19 @@ To set the environment variables locally, copy the [.env.example](https://github
 | GITHUB_CLIENT_SECRET                          | Client secret of the GitHub App created according to [this article](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App).                       | Client secret for GitHub App.                                           |
 | GITHUB_APP_ID                                 | ID of the GitHub App created according to [this article](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App).                                        | App ID for GitHub App.                                                  |
 | GITHUB_PRIVATE_KEY_BASE_64                    | Base 64 encoded version of the private key obtained when creating the GitHub App according to [this article](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App). | Base64 encoded private key for GitHub App.             |
+
+The GitHub private key residing in `GITHUB_PRIVATE_KEY_BASE_64` must be PKCS8. When creating a private key through the GitHub App settings, you'll obtain a PKCS1 key. The key must manually be converted from PKCS1 to PKCS8 before base64 encoding it. This can be done as follows:
+
+```bash
+openssl pkcs8 -topk8 -inform PEM -outform PEM -nocrypt \
+  -in private-key-pkcs1.pem \
+  -out private-key-pkcs8.pem
+```
+
+The key can then be base 64 encoded as follows:
+
+```bash
+base64 -i ~/Downloads/private-key-pkcs8.pem | pbcopy
+```
+
+The output can be assigned to the `GITHUB_PRIVATE_KEY_BASE_64` environment variable.
