@@ -14,8 +14,9 @@ To set the environment variables locally, copy the [.env.example](https://github
 | NEXTAUTH_SECRET                               | Use `openssl rand -base64 32` to generate a 32 bytes value. | Secret for NextAuth.                                         |
 | REDIS_URL                                     | localhost                                      | URL for Redis.                                                          |
 | POSTGRESQL_HOST                               | localhost                                      | Host for PostgreSQL.                                                    |
-| POSTGRESQL_USER                               | dbuser                                         | Username for PostgreSQL.                                                |
-| POSTGRESQL_DB                                 | db                                             | Database name for PostgreSQL.                                           |
+| POSTGRESQL_USER                               |                                                | Username for the PostgreSQL database.                                                |
+| POSTGRESQL_PASSWORD                           |                                          | Password for the PostgreSQL database.                                                |
+| POSTGRESQL_DB                                 | shape-docs                                             | Database name for PostgreSQL.                                           |
 | REPOSITORY_NAME_SUFFIX                        | -openapi                                       | Suffix for repository names. Shape Docs only considers repositories with this suffix.                                            |
 | GITHUB_WEBHOOK_SECRET                         | Secret specified when [creating the GitHub App](https://github.com/shapehq/shape-docs/wiki/Creating-a-GitHub-App). | Secret for GitHub webhooks.                                  |
 | GITHUB_WEBHOK_REPOSITORY_ALLOWLIST            |                                                | Comma-separated allowlist for GitHub webhook repositories. See the [Limiting Pull Request Comments](https://github.com/shapehq/shape-docs/wiki/Limiting-Pull-Request-Comments) article for more information.                              |
