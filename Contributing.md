@@ -1,15 +1,13 @@
 Pull requests with bug fixes and new features are much appreciated. We are happy to review PRs and merge them once they are ready, as long as they fit within the vision of Shape Docs.
 
+To start working on the Shape Docs project, you will need to run the app locally as described in [Running Shape Docs Locally](https://github.com/shapehq/shape-docs/wiki/Running-Shape-Docs-Locally).
+
 ### Vision
 
 The vision for Shape Docs is:
 
 - Centralize OpenAPI documentation for multiple services, making it easier for developers to locate and manage documentation.
 - Facilitate spec-driven development by ensuring OpenAPI specifications are kept under version control and changes are carefully peer-reviewed.
-
-### Getting started
-
-To start working on the Shape Docs project, you will need to run the app locally as described in [Running Shape Docs Locally](https://github.com/shapehq/shape-docs/wiki/Running-Shape-Docs-Locally).
 
 ### Getting changes into the codebase
 
