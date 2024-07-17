@@ -24,7 +24,7 @@ The contents of the repository should look as below.
 <img width="750" src="https://github.com/shapehq/shape-docs/blob/main/wiki/example-openapi-repository-without-config.png?raw=true" />
 </div>
 
-You can add all the OpenAPI specifications you would like to any branch or tag within the repository, and they will all show up in the portal. See the [[Browsing the Documentation|Browsing the Documentation]] article for more information.
+You can add all the OpenAPI specifications you would like to any branch or tag within the repository, and they will all show up in the portal. See the [[Browsing Documentation|Browsing Documentation]] article for more information.
 
 ## Customize the Project
 
