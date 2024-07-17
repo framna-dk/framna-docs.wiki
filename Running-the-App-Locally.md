@@ -1,39 +1,47 @@
-After setting the `.env` file with the proper keys and installing the project dependencies, you should now connect the web app to PostgreSQL.
+### Connecting the Web App to PostgreSQL
 
-1. Install PostgreSQL using `brew install postgresql` or download it [here](https://www.postgresql.org/download/).
+After setting the `.env` file with the proper keys and installing the project dependencies, follow these steps to connect your web app to PostgreSQL:
 
-> _If you prefer to use a database management interface, you can install [postgres.app](https://postgresapp.com/downloads.html)._
+1. **Install PostgreSQL**  
+   Use `brew install postgresql` or download it [here](https://www.postgresql.org/download/).
 
-2. Install Redis using `brew install redis` or download it [here](https://redis.io/docs/latest/get-started/).
+   > _If you prefer to use a database management interface, you can install [postgres.app](https://postgresapp.com/downloads.html)._
 
-3. Create the database **db** owned by **dbuser** (refer to POSTGRESQL_DB & POSTGRESQL_USER keys in the `.env` file)
+2. **Install Redis**  
+   Use `brew install redis` or download it [here](https://redis.io/docs/latest/get-started/).
 
-4. Use the file `./create-tables.sql` to create the tables by running 
+3. **Create the Database**  
+   Create the database **db** owned by **dbuser** (refer to `POSTGRESQL_DB` & `POSTGRESQL_USER` keys in the `.env` file).
 
-```
-psql -h localhost -U dbuser -d db -f path/to/create-tables.sql
-```
+4. **Create Tables**  
+   Use the file `./create-tables.sql` to create the tables by running:
+   ```
+   psql -h localhost -U dbuser -d db -f path/to/create-tables.sql
+   ```
 
-_If you want to verify the created tables, run_
-```
-psql -h localhost -U dbuser -d db
-```
-_And once connected, list the tables with_
+   _To verify the created tables, run:_
+   ```
+   psql -h localhost -U dbuser -d db
+   ```
+   _And once connected, list the tables with_
 
-```
-\dt
-```
+   ```
+   \dt
+   ```
 
-5. Start the Redis server
-```
-brew services start redis
-```
-Verify that Redis is running
-```
-redis-cli ping
-```
-If Redis is running, it should return `PONG`.
+5. **Start the Redis server**
+   Start the Redis server with:
+   ```
+   brew services start redis
+   ```
+   Verify that Redis is running
+   ```
+   redis-cli ping
+   ```
+   If Redis is running, it should return `PONG`.
 
-6. Run the solution
-```
-npm run dev```
+6. **Run the solution**
+   Finally, run the solution with:
+   ```
+   npm run dev
+   ```
