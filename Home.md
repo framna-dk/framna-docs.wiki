@@ -24,4 +24,5 @@ Shape Docs makes managing and previewing OpenAPI documentation a breeze, streaml
 - [[Setting Environment Variables|Setting Environment Variables]]
 - [[Deploying Shape Docs|Deploying Shape Docs]]
 - [[Limiting Pull Request Comments|Limiting Pull Request Comments]]
+- [[Running Shape Docs Locally|Running Shape Docs Locally]]
 - [[Contributing|Contributing]]
