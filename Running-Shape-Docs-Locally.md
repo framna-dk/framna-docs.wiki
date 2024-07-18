@@ -1,4 +1,4 @@
-After creating the .env.local file and setting the environment variables as descrbied in the [[Setting Environment Variables|Setting Environment Variables]] article, you may follow the steps outlined in this section to run Shape Docs locally.
+After creating the .env.local file and setting the environment variables as described in the [[Setting Environment Variables|Setting Environment Variables]] article, you may follow the steps outlined in this section to run Shape Docs locally.
 
 ### Install prerequisites
 
