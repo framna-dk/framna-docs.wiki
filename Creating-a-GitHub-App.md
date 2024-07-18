@@ -67,3 +67,9 @@ Once you have registered the GitHub App, you should take note of the following d
 - Private key.
 
 These details are needed when [[setting the environment variables|Setting Environment Variables]]. The client secret and private key can be generated from the app settings.
+
+### Install the app
+
+After registering the app, it must be installed on either your personal account or an organization in order to access private repositories for the account or organization. You may install the app from the "Install App" section of the app details.
+
+Shape Docs supports an app being installed on multiple accounts and organizations and will load repositories for all the organizations an authorized GitHub user is a member of. Note that in order for an app to be installed on organizations that the App Managers aren't part of, the app must be made public. It does not, however, need to be listed on GitHub Marketplace.
