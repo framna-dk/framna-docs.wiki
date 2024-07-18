@@ -26,7 +26,7 @@ The contents of the repository should look as below.
 
 You can add all the OpenAPI specifications you would like to any branch or tag within the repository, and they will all show up in the portal. See the [[Browsing Documentation|Browsing Documentation]] article for more information.
 
-## Customize the Project
+### Customize the Project
 
 By default, Shape Docs will use the repository name with the “-openapi” ending removed as the name of the project, and it will show a placeholder icon in the list of projects.
 
@@ -47,7 +47,7 @@ The contents of the repository should look as below.
 <img width="750" src="https://github.com/shapehq/shape-docs/blob/main/wiki/example-openapi-repository-with-config.png?raw=true" />
 </div>
 
-## Displaying Remote Versions and Specifications
+### Displaying Remote Versions and Specifications
 
 Shape Docs can display OpenAPI specifications that are hosted on a third-party public site. 
 
