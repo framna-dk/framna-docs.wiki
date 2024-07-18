@@ -4,7 +4,7 @@ After creating the .env.local file and setting the environment variables as desc
 
 Shape Docs persists long-term data in PostgreSQL and caches data in Redis. Therefore you need both PostgreSQL and Redis isntalled in order to run Shape Docs.
 
-#### Install and Setup PostgreSQL
+#### Install PostgreSQL and create tables
 
 PostgreSQL can be installed with [Homebrew](https://brew.sh):
 
