@@ -28,3 +28,9 @@ The built application can then be started by executing this command:
 ```bash
 npm run start
 ```
+
+The application can also be run in [standalone mode](https://nextjs.org/docs/pages/api-reference/next-config-js/output#automatically-copying-traced-files) by running the `node` CLI directly:
+
+```bash
+node .next/standalone/server.js
+```
