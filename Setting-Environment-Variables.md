@@ -37,7 +37,7 @@ openssl pkcs8 -topk8 -inform PEM -outform PEM -nocrypt \
 The key can then be base 64 encoded as follows:
 
 ```bash
-base64 -i ~/Downloads/private-key-pkcs8.pem | pbcopy
+base64 -i private-key-pkcs8.pem | pbcopy
 ```
 
 The output can be assigned to the `GITHUB_PRIVATE_KEY_BASE_64` environment variable.
