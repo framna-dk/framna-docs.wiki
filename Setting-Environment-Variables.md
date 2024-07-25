@@ -10,6 +10,7 @@ To set the environment variables locally, copy the [.env.example](https://github
 | SHAPE_DOCS_PROJECT_CONFIGURATION_FILENAME     | .shape-docs.yml                                | Filename for the project configuration file residing in the repository. See the [Adding Documentation to Shape Docs](https://github.com/shapehq/shape-docs/wiki/Adding-Documentation-to-Shape-Docs) for more information.                      |
 | NEXT_PUBLIC_SHAPE_DOCS_TITLE                  | Shape Docs                                     | Title of the site.                                                   |
 | NEXT_PUBLIC_SHAPE_DOCS_DESCRIPTION            | Documentation for Shape's APIs                 | Metadata description of the site.                                             |
+| NEXT_PUBLIC_SHAPE_DOCS_HELP_URL               | https://github.com/shapehq/shape-docs/wiki     | Link to website where users can learn more about Shape Docs.                                             |
 | NEXTAUTH_URL_INTERNAL                         | http://localhost:3000                          | Internal URL for NextAuth.                                              |
 | NEXTAUTH_SECRET                               | Use `openssl rand -base64 32` to generate a 32 bytes value. | Secret for NextAuth.                                         |
 | REDIS_URL                                     | localhost                                      | URL for Redis.                                                          |
