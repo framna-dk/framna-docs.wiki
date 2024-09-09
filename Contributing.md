@@ -1,10 +1,10 @@
-Pull requests with bug fixes and new features are much appreciated. We are happy to review PRs and merge them once they are ready, as long as they fit within the vision of Shape Docs.
+Pull requests with bug fixes and new features are much appreciated. We are happy to review PRs and merge them once they are ready, as long as they fit within the vision of Framna Docs.
 
-To start working on the Shape Docs project, you will need to run the app locally as described in [Running Shape Docs Locally](https://github.com/shapehq/shape-docs/wiki/Running-Shape-Docs-Locally).
+To start working on the Framna Docs project, you will need to run the app locally as described in [Running Framna Docs Locally](https://github.com/shapehq/framna-docs/wiki/Running-Framna-Docs-Locally).
 
 ### Vision
 
-The vision for Shape Docs is:
+The vision for Framna Docs is:
 
 - Centralize OpenAPI documentation for multiple services, making it easier for developers to locate and manage documentation.
 - Facilitate spec-driven development by ensuring OpenAPI specifications are kept under version control and changes are carefully peer-reviewed.
@@ -23,4 +23,4 @@ You can verify that the production build succeeds by running `npm build` locally
 
 ### License
 
-Shape Docs is released under the MIT license and all changes made to the codebase will be released under the same license. For more details, see the [LICENSE](https://github.com/shapehq/shape-docs/blob/develop/LICENSE) file.
+Framna Docs is released under the MIT license and all changes made to the codebase will be released under the same license. For more details, see the [LICENSE](https://github.com/shapehq/framna-docs/blob/develop/LICENSE) file.
