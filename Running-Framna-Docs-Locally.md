@@ -1,8 +1,8 @@
-After creating the .env.local file and setting the environment variables as described in the [[Setting Environment Variables|Setting Environment Variables]] article, you may follow the steps outlined in this section to run Shape Docs locally.
+After creating the .env.local file and setting the environment variables as described in the [[Setting Environment Variables|Setting Environment Variables]] article, you may follow the steps outlined in this section to run Framna Docs locally.
 
 ### Install prerequisites
 
-Shape Docs persists long-term data in PostgreSQL and caches data in Redis. Therefore you need both PostgreSQL and Redis isntalled in order to run Shape Docs.
+Framna Docs persists long-term data in PostgreSQL and caches data in Redis. Therefore you need both PostgreSQL and Redis isntalled in order to run Framna Docs.
 
 #### Install PostgreSQL and create tables
 
@@ -17,10 +17,10 @@ Alternatively, you may download PostgreSQL from [postgresql.org](https://www.pos
 With PostgreSQL installed, you need to create a database. Do this by running the following command in your Terminal.
 
 ```bash
-createdb shape-docs
+createdb framna-docs
 ```
 
-Make sure to replace `shape-docs` with the database name specified in the `POSTGRESQL_DB` environment variable.
+Make sure to replace `framna-docs` with the database name specified in the `POSTGRESQL_DB` environment variable.
 
 By default, PostgreSQL will create databases under the current user and with an empty database. You can find your username by running the following in the terminal.
 
@@ -33,10 +33,10 @@ The output of the command should be assigned to the `POSTGRESQL_USER` environmen
 Next, connect to the database by running the following command:
 
 ```bash
-psql shape-docs
+psql framna-docs
 ```
 
-Make sure to replace `shape-docs` with the database name specified in the `POSTGRESQL_DB` environment variable. Create the tables in the database by running the queries in [create-tables.sql](https://github.com/shapehq/shape-docs/blob/develop/create-tables.sql).
+Make sure to replace `framna-docs` with the database name specified in the `POSTGRESQL_DB` environment variable. Create the tables in the database by running the queries in [create-tables.sql](https://github.com/shapehq/framna-docs/blob/develop/create-tables.sql).
 
 ```bash
 \i create-tables.sql
@@ -94,10 +94,10 @@ npm install
 
 ### Run the app
 
-Finally, you may run Shape Docs locally with:
+Finally, you may run Framna Docs locally with:
 
 ```bash
 npm run dev
 ```
 
-Shape Docs should now be reachable on [http://localhost:3000](http://localhost:3000) 🚀
+Framna Docs should now be reachable on [http://localhost:3000](http://localhost:3000) 🚀
