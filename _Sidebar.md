@@ -2,7 +2,7 @@
 
 ### 🚀 Getting Started
 
-- [[Adding Documentation to Shape Docs|Adding Documentation to Framna Docs]]
+- [[Adding Documentation to Framna Docs|Adding Documentation to Framna Docs]]
 - [[Browsing Documentation|Browsing Documentation]]
 - [[Updating Documentation|Updating Documentation]]
 - [[Granting Access to Documentation|Granting Access to Documentation]]
