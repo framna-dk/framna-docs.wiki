@@ -7,10 +7,10 @@ To set the environment variables locally, copy the [.env.example](https://github
 | Environment Variable                          | Value                                  | Description                                                             |
 |------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------|
 | FRAMNA_DOCS_BASE_URL                           | http://localhost:3000                          | Base URL for the deployment.                                |
-| FRAMNA_DOCS_PROJECT_CONFIGURATION_FILENAME     | .framna-docs.yml                                | Filename for the project configuration file residing in the repository. See the [Adding Documentation to Framna Docs](https://github.com/shapehq/framna-docs/wiki/Adding-Documentation-to-Framna-Docs) for more information.                      |
 | FRAMNA_DOCS_TITLE                  | Framna Docs                                     | Title of the site.                                                   |
 | FRAMNA_DOCS_DESCRIPTION            | Documentation for Framna's APIs                 | Metadata description of the site.                                             |
 | FRAMNA_DOCS_HELP_URL               | https://github.com/shapehq/framna-docs/wiki     | Link to website where users can learn more about Framna Docs.                                             |
+| FRAMNA_DOCS_PROJECT_CONFIGURATION_FILENAME     | .framna-docs.yml                                | Filename for the project configuration file residing in the repository. See the [Adding Documentation to Framna Docs](https://github.com/shapehq/framna-docs/wiki/Adding-Documentation-to-Framna-Docs) for more information.                      |
 | NEXTAUTH_URL_INTERNAL                         | http://localhost:3000                          | Internal URL for NextAuth.                                              |
 | NEXTAUTH_SECRET                               | Use `openssl rand -base64 32` to generate a 32 bytes value. | Secret for NextAuth.                                         |
 | REDIS_URL                                     | localhost                                      | URL for Redis.                                                          |
