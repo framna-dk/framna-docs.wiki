@@ -10,6 +10,7 @@ To set the environment variables locally, copy the [.env.example](https://github
 | FRAMNA_DOCS_DESCRIPTION            | Documentation for Framna's APIs                 | Metadata description of the site.                                             |
 | FRAMNA_DOCS_HELP_URL               | https://github.com/shapehq/framna-docs/wiki     | Link to website where users can learn more about Framna Docs.                                             |
 | FRAMNA_DOCS_PROJECT_CONFIGURATION_FILENAME     | .framna-docs.yml                                | Filename for the project configuration file residing in the repository. See the [Adding Documentation to Framna Docs](https://github.com/shapehq/framna-docs/wiki/Adding-Documentation-to-Framna-Docs) for more information.                      |
+| NEXTAUTH_URL                               | https://example.com | URL on which Framna Docs is hosted.                                         |
 | NEXTAUTH_SECRET                               | Use `openssl rand -base64 32` to generate a 32 bytes value. | Secret for NextAuth.                                         |
 | REDIS_URL                                     | localhost                                      | URL for Redis.                                                          |
 | POSTGRESQL_HOST                               | localhost                                      | Host for PostgreSQL.                                                    |
