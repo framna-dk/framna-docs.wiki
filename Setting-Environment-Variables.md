@@ -6,6 +6,7 @@ To set the environment variables locally, copy the [.env.example](https://github
 
 | Environment Variable                          | Value                                  | Description                                                             |
 |------------------------------------------------|------------------------------------------------|-------------------------------------------------------------------------|
+| FRAMNA_DOCS_BASE_URL                  | https://docs.example.com/                               | Domain name Framna Docs is deployed on.                                                   |
 | FRAMNA_DOCS_TITLE                  | Framna Docs                                     | Title of the site.                                                   |
 | FRAMNA_DOCS_DESCRIPTION            | Documentation for Framna's APIs                 | Metadata description of the site.                                             |
 | FRAMNA_DOCS_HELP_URL               | https://github.com/shapehq/framna-docs/wiki     | Link to website where users can learn more about Framna Docs.                                             |
