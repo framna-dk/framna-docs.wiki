@@ -49,7 +49,7 @@ The contents of the repository should look as below.
 
 ### Displaying Remote Versions and Specifications
 
-Framna Docs can display OpenAPI specifications that are hosted on a third-party public site. 
+Framna Docs can display OpenAPI specifications that are hosted on a third-party public site. If the spec cannot be public IP whitelisting can be used to allow Framna Docs to access the spec. If you are on Framna's deployment the following IPs should be whitelisted: `3.64.84.197, 52.28.118.4`.
 
 These specifications can be listed in the project configuration file within a repository. Specifications are associated with a remote version. A project configuration file can list multiple remote versions, and each version can have multiple specifications as shown below.
 
