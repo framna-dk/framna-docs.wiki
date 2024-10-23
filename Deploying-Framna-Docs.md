@@ -1,4 +1,4 @@
-You may deploy Shape Docs in any way you see fit for your infrastructure. At a high level, there are the following two recommended ways of deploying Shape Docs.
+You may deploy Framna Docs in any way you see fit for your infrastructure. At a high level, there are the following two recommended ways of deploying Framna Docs.
 
 ### Deploy in a Docker container
 
