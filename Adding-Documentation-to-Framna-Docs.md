@@ -49,9 +49,13 @@ The contents of the repository should look as below.
 
 ### Displaying Remote Versions and Specifications
 
-Framna Docs can display OpenAPI specifications that are hosted on a third-party public site. If the spec cannot be public IP whitelisting can be used to allow Framna Docs to access the spec. If you are on Framna's deployment the following IPs should be whitelisted: `3.64.84.197, 52.28.118.4`.
+Framna Docs can display OpenAPI specifications that are hosted on a third-party site. These specifications can be listed in the project configuration file within a repository. Specifications are associated with a remote version. A project configuration file can list multiple remote versions, and each version can have multiple specifications as shown below.
 
-These specifications can be listed in the project configuration file within a repository. Specifications are associated with a remote version. A project configuration file can list multiple remote versions, and each version can have multiple specifications as shown below.
+If the spec cannot be public, IP whitelisting or basic auth can be used to allow Framna Docs to access the spec.
+
+If you are on Framna's deployment the following IPs should be whitelisted: `3.64.84.197, 52.28.118.4`.
+
+If you wish to use basic auth, a specification can list authentication information as seen in the example below. Note that both username and password must be encrypted with Framna Docs' public key before stored in the configuration. You can encrypt your information on the `/encrypt` page (e.g. https://docs.framna.com/encrypt).
 
 ```yml
 name: Example
@@ -63,12 +67,18 @@ remoteVersions:
       url: https://foo.example.com/api/swagger/v1/swagger.yaml
     - name: Bar Service
       url: https://bar.example.com/api/swagger/v1/swagger.yaml
+    - name: FooBar Service
+      url: https://foobar.example.com/api/swagger/v1/swagger.yaml
+      auth:
+        type: basic
+        encryptedUsername: iOYpcgoScpY+CsueQB5bk/J34GmNZbUBzeh4Em46TbUCzdX0Iwp3XbODS6WuR+sh7j5p5wI...
+        encryptedPassword: lChXZ+Qf6OoakRBKAho1cYhrQQ7vlx46K/8I3eL1VZDweun4vTXdpjL5x1bGDD170tyZagT...
   - name: Development
     specifications:
     - name: Foo Service
       url: https://foo-dev.example.com/api/swagger/v1/swagger.yaml
     - name: Bar Service
-      url: https://bar-dev.example.com/api/swagger/v1/swagger.yaml 
+      url: https://bar-dev.example.com/api/swagger/v1/swagger.yaml
 ```
 
 It is not necessary to include OpenAPI specification files in the root of your repository when using remote versions.
