@@ -31,7 +31,7 @@ To set the environment variables locally, copy the [.env.example](https://github
 | GITHUB_APP_ID                                 | ID of the GitHub App created according to [this article](https://github.com/shapehq/framna-docs/wiki/Creating-a-GitHub-App).                                        | App ID for GitHub App.                                                  |
 | GITHUB_PRIVATE_KEY_BASE_64                    | Base 64 encoded version of the private key obtained when creating the GitHub App according to [this article](https://github.com/shapehq/framna-docs/wiki/Creating-a-GitHub-App). | Base64 encoded private key for GitHub App.             |
 | ENCRYPTION_PUBLIC_KEY_BASE_64                    | Base 64 encoded version of the public key. [Instructions below](#encryption_public_key_base_64--encryption_private_key_base_64). | Public key used for encrypting remote specification credentials             |
-| ENCRYPTION_PRIVATE_KEY_BASE_64                    | Base 64 encoded version of the private key. [Instructions below] | Private key used for decrypting remote specification credentials             |
+| ENCRYPTION_PRIVATE_KEY_BASE_64                    | Base 64 encoded version of the private key. [Instructions below](#encryption_public_key_base_64--encryption_private_key_base_64). | Private key used for decrypting remote specification credentials             |
 
 ### GITHUB_PRIVATE_KEY_BASE_64
 The GitHub private key residing in `GITHUB_PRIVATE_KEY_BASE_64` must be PKCS8. When creating a private key through the GitHub App settings, you'll obtain a PKCS1 key. The key must manually be converted from PKCS1 to PKCS8 before base64 encoding it. This can be done as follows:
