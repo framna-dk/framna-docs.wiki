@@ -49,13 +49,14 @@ The contents of the repository should look as below.
 
 ### Displaying Remote Versions and Specifications
 
-Framna Docs can display OpenAPI specifications that are hosted on a third-party site. These specifications can be listed in the project configuration file within a repository. Specifications are associated with a remote version. A project configuration file can list multiple remote versions, and each version can have multiple specifications as shown below.
+Framna Docs can display OpenAPI specifications that are hosted on a third-party site. These specifications can be listed in the project configuration file within a repository. Specifications are associated with a remote version. A project configuration file can list multiple remote versions, and each version can have multiple specifications, as shown below.
 
-If the spec cannot be public, IP whitelisting or basic auth can be used to allow Framna Docs to access the spec.
+If the spec cannot be made public, you may use IP whitelisting or basic auth to allow Framna Docs to access the spec.
 
-If you are on Framna's deployment the following IPs should be whitelisted: `3.64.84.197, 52.28.118.4`.
+> [!NOTE]
+> If you are on Framna's deployment, the following IPs should be whitelisted: `3.64.84.197` and `52.28.118.4`.
 
-If you wish to use basic auth, a specification can list authentication information as seen in the example below. Note that both username and password must be encrypted with Framna Docs' public key before stored in the configuration. You can encrypt your information on the `/encrypt` page (e.g. https://docs.framna.com/encrypt).
+If you wish to use basic auth, a specification can list authentication information, as seen in the example below. Note that both the username and password must be encrypted with Framna Docs' public key before being stored in the configuration. You can encrypt your information on the `/encrypt` page (e.g., https://docs.framna.com/encrypt)
 
 ```yml
 name: Example
