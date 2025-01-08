@@ -53,10 +53,13 @@ Framna Docs can display OpenAPI specifications that are hosted on a third-party 
 
 If the spec cannot be made public, you may use IP whitelisting or basic auth to allow Framna Docs to access the spec.
 
-> [!NOTE]
-> If you are on Framna's deployment, the following IPs should be whitelisted: `3.64.84.197` and `52.28.118.4`.
+#### IP Whitelisting
 
-If you wish to use basic auth, a specification can list authentication information, as seen in the example below. Note that both the username and password must be encrypted with Framna Docs' public key before being stored in the configuration. You can encrypt your information on the `/encrypt` page (e.g., https://docs.framna.com/encrypt)
+If you are on Framna's deployment, the following IPs should be whitelisted: `3.64.84.197` and `52.28.118.4`. These are the IPs used by Framna Docs to fetch the documentation.
+
+#### Basic Auth
+
+Framna Docs supports basic auth for remote specifications. If you wish to use basic auth, a remote specification can list authentication information, as seen in the example below. Note that both the username and password must be encrypted with Framna Docs' public key before being stored in the configuration. You should encrypt your information on the `/encrypt` page (e.g., https://docs.framna.com/encrypt)
 
 ```yml
 name: Example
