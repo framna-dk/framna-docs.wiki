@@ -1,1 +1,1 @@
-Framna Docs is built with ❤️ by [Shape](https://shape.dk) in Denmark. Oh, and [we are hiring 🤗](https://careers.shape.dk)
+Framna Docs is built with ❤️ by [Shape (becoming Framna)](https://shape.dk) in Denmark. Oh, and [we are hiring 🤗](https://careers.shape.dk)
