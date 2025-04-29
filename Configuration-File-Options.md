@@ -6,6 +6,7 @@
 |`remoteVersions`|Reference specifications from remote sources.<br>Specifications can be behind IP-whitelisting or basic auth.<br>See https://github.com/shapehq/framna-docs/wiki/Adding-Documentation-to-Framna-Docs#displaying-remote-versions-and-specifications for more info.|See below.|
 
 ## Remote versions
+See https://github.com/shapehq/framna-docs/wiki/Adding-Documentation-to-Framna-Docs#displaying-remote-versions-and-specifications for how to use.
 ```
 remoteVersions:
   - name: Production
