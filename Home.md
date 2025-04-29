@@ -17,6 +17,7 @@ Framna Docs makes managing and previewing OpenAPI documentation a breeze, stream
 - [[Browsing Documentation|Browsing Documentation]]
 - [[Updating Documentation|Updating Documentation]]
 - [[Granting Access to Documentation|Granting Access to Documentation]]
+- [[Configuration File Reference|Configuration-File-Options]]
 
 ### 👩‍💻 Deploying & Contributing
 
