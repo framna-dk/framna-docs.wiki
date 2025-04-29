@@ -1,7 +1,7 @@
 |Option|Description|Example|
 |-|-|-|
 |`name`|Project name to display in Framna Docs. If none is provided the repository name (stripped from with the postfix) is used.|```name: My Project```|
-|`icon`|Name of an image file stored in the root of the repository to be used as the project's icon. A 256x256 PNG works well.|```icon: icon.png```| 
+|`image`|Name of an image file stored in the root of the repository to be used as the project's icon. A 256x256 PNG works well.|```icon: icon.png```| 
 |`defaultSpecificationName`|The specification to be displayed per default if none is selected. Useful when the project has multiple specs.|```defaultSpecificationName: partner-api-openapi.yml```
 |`remoteVersions`|Reference specifications from remote sources.<br>Specifications can be behind IP-whitelisting or basic auth.<br>See https://github.com/shapehq/framna-docs/wiki/Adding-Documentation-to-Framna-Docs#displaying-remote-versions-and-specifications for more info.|See below.|
 
