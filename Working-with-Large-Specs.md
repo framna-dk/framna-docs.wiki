@@ -34,6 +34,12 @@ npx -y @redocly/cli bundle ./src/openapi.yml -o ./openapi-bundle.yml
 We run this script before committing changes to the -openapi repository.
 Then, we configure Framna Docs to use openapi-bundle.yml as the default specification via the [`defaultSpecificationName`](https://github.com/shapehq/framna-docs/wiki/Configuration-File-Options) parameter.
 
+```
+$./bundle.sh
+bundling src/openapi.yml...
+📦 Created a bundle for src/openapi.yml at openapi-bundle.yml 9ms.
+```
+
 ## 🪄 Pro Tip: Git Hook Integration
 
 Add a pre-push Git hook that runs the bundling step automatically.
