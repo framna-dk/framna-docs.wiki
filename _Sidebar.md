@@ -16,3 +16,6 @@
 - [[Limiting Pull Request Comments|Limiting Pull Request Comments]]
 - [[Running Framna Docs Locally|Running Framna Docs Locally]]
 - [[Contributing|Contributing]]
+
+### 🤌 OpenAPI Tips & Tricks
+- [[Working with Large Specs]]
