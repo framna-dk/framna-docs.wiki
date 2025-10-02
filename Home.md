@@ -27,3 +27,6 @@ Framna Docs makes managing and previewing OpenAPI documentation a breeze, stream
 - [[Limiting Pull Request Comments|Limiting Pull Request Comments]]
 - [[Running Framna Docs Locally|Running Framna Docs Locally]]
 - [[Contributing|Contributing]]
+
+### 🤌 OpenAPI Tips & Tricks
+- [[Working with Large Specs]]
