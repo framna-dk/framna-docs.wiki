@@ -19,7 +19,7 @@ This allows you to structure your API specification as a collection of smaller, 
 Many tools (including **Framna Docs**) expect a **single OpenAPI file** as input.  
 To go from multiple source files to one specification, you’ll need to use a process called **bundling**.  
 
-We recommend [Redocly’s CLI](https://redocly.com/docs/cli/) for this task—it provides reliable bundling and linting.  
+We recommend [Redocly’s CLI](https://redocly.com/docs/cli/) for this task. 
 
 Here’s a sample script that bundles your OpenAPI files:
 
