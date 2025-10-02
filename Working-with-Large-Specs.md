@@ -73,3 +73,7 @@ Install with
 ```bash
 git config core.hooksPath .githooks
 ```
+
+## Getting started
+
+There's a starter repository right here: https://github.com/shapehq/starter-openapi-bundled to get you going 🚀 
